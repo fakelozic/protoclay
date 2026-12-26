@@ -1,40 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="clay" x1=".15" y1="0" x2=".7" y2="1">
-      <stop stop-color="#fbb983"/>
-      <stop offset=".45" stop-color="#e58350"/>
-      <stop offset="1" stop-color="#c9643b"/>
-    </linearGradient>
-    <linearGradient id="hand" x1="0" y1="0" x2=".5" y2="1">
-      <stop stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#f0e9e2"/>
-    </linearGradient>
-    <radialGradient id="press" gradientUnits="userSpaceOnUse" cx="70" cy="70" r="48">
-      <stop offset=".3" stop-color="#a8492a" stop-opacity=".62"/>
-      <stop offset=".62" stop-color="#b5532f" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#b5532f" stop-opacity="0"/>
-    </radialGradient>
-    <path id="block" d="M9 34C9 15 17 8 35 8C50 7 66 9 82 8C102 7 111 16 111 34C111 41 113 46 111 53C108 63 98 64 90 60C80 55 69 49 60 56C51 63 56 75 61 85C66 96 63 106 52 108C46 109 41 108 35 108C17 108 9 100 9 82C9 66 10 51 9 34Z"/>
-    <clipPath id="in"><use href="#block"/></clipPath>
-    <path id="p" d="M65 62V113L77 102.500L86 121L98 115.500L89 98H105.500Z"/>
+    <linearGradient id="clay" x1=".15" y1="0" x2=".75" y2="1"><stop stop-color="#fcbd88"/><stop offset=".45" stop-color="#ea8b57"/><stop offset="1" stop-color="#d2683d"/></linearGradient>
+    <radialGradient id="hollow" gradientUnits="userSpaceOnUse" cx="106" cy="102" r="72"><stop offset=".3" stop-color="#ffeedb"/><stop offset=".62" stop-color="#ffd7ae"/><stop offset="1" stop-color="#f6aa73"/></radialGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#93421f"/><stop offset=".38" stop-color="#93421f"/><stop offset=".52" stop-color="#bf6f42"/><stop offset="1" stop-color="#c97a4b"/></linearGradient>
+    <linearGradient id="hand" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f0e9e2"/></linearGradient>
   </defs>
-  <use href="#block" y="8" fill="#2c0f06" opacity=".24"/>
-  <use href="#block" y="5" fill="#77321a"/>
-  <use href="#block" fill="url(#clay)"/>
-  <g clip-path="url(#in)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect width="128" height="128" fill="url(#press)"/>
-    <!-- the light upper edge -->
-    <path d="M10.500 60C10 22 15 10 38 9.500C54 8.500 66 11 82 9.500C100 8.500 108 16 109.500 32" stroke="#ffe9cd" stroke-width="3.200" opacity=".85"/>
-    <!-- where two fingers went over it -->
-    <path d="M26 58C26 38 35 28 57 28" stroke="#ba5f36" stroke-width="7.500"/>
-    <path d="M28.800 60C29 42 37 32.500 57 32.300" stroke="#ffc697" stroke-width="2.600" opacity=".9"/>
-    <path d="M26 88C25.500 82 25.500 79 26 75" stroke="#a34d2b" stroke-width="7.500"/>
-    <path d="M29 89.500C28.500 83 28.500 80 29 76.500" stroke="#f0a56f" stroke-width="2.600" opacity=".8"/>
+  <path d="M8 34C8 15 16 8 34 8C50 7 67 9 83 8C103 7 112 16 112 34C112 50 112 62 112 78C112 96 104 104 86 104H34C16 104 8 96 8 78C8 64 8 50 8 34Z" transform="translate(0 9)" fill="#2c0f06" opacity=".16"/>
+  <path d="M8 34C8 15 16 8 34 8C50 7 67 9 83 8C103 7 112 16 112 34C112 50 112 62 112 78C112 96 104 104 86 104H34C16 104 8 96 8 78C8 64 8 50 8 34Z" transform="translate(0 6)" fill="url(#lip)"/>
+  <!-- the dent: bright where it is open, deeper under the edge -->
+  <path d="M8 34C8 15 16 8 34 8C50 7 67 9 83 8C103 7 112 16 112 34C112 50 112 62 112 78C112 96 104 104 86 104H34C16 104 8 96 8 78C8 64 8 50 8 34Z" fill="url(#hollow)"/>
+  <!-- the clay, first its bright edge, then itself -->
+  <path d="M8 34C8 15 16 8 34 8C50 7 67 9 83 8C103 7 112 16 112 34C112 46 112 53 112 59C108 67 98 66 90 60C80 52.5 70.0 44 59.0 50.5C49 57.0 50 70 53 80C56 90 57 104 44 104H34C16 104 8 96 8 78C8 64 8 50 8 34Z" fill="#ffd0a2"/>
+  <path d="M8 34C8 15 16 8 34 8C50 7 67 9 83 8C103 7 112 16 112 34C112 44.3 112 51.3 112 57.3C108 65.3 98 64.3 90 58.3C80 50.8 69.15 42.3 57.81 49.31C47.3 55.81 48.3 70 51.3 80C54.3 90 55.3 104 42.3 104H34C16 104 8 96 8 78C8 64 8 50 8 34Z" fill="url(#clay)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.600 58C9.200 22 14.500 10 37 9.600C54 8.600 67 10.900 83 9.600C101 8.600 109 16.500 110.400 32" stroke="#fff0dc" stroke-width="3.200" opacity=".85"/>
+    <path d="M25 57C25 37 34 27.500 54 27.500" stroke="#c0633a" stroke-width="7.500"/><path d="M27.800 59C28 41 36 32 54 31.800" stroke="#ffcca0" stroke-width="2.600" opacity=".95"/>
+    <path d="M25 84C24.500 79 24.500 77 25 74" stroke="#b0552f" stroke-width="7.500"/><path d="M28 85.500C27.500 80 27.500 78 28 75.500" stroke="#f6b07c" stroke-width="2.600" opacity=".9"/>
   </g>
-  <!-- the pointer -->
-  <g stroke-linejoin="round">
-    <use href="#p" transform="translate(1 4)" fill="#2c0f06" stroke="#2c0f06" stroke-width="9" opacity=".28"/>
-    <use href="#p" fill="#331a12" stroke="#331a12" stroke-width="9.500"/>
-    <use href="#p" fill="url(#hand)" stroke="#fbf7f3" stroke-width="2"/>
-  </g>
+  <g stroke-linejoin="round"><path d="M65 62V113L77 102.500L86 121L98 115.500L89 98H105.500Z" fill="#331a12" stroke="#331a12" stroke-width="9.500"/><path d="M65 62V113L77 102.500L86 121L98 115.500L89 98H105.500Z" fill="url(#hand)" stroke="#fbf7f3" stroke-width="2"/></g>
 </svg>
